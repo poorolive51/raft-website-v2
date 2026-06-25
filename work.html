@@ -8,39 +8,39 @@
   <link rel="icon" type="image/png" href="images/logo.png">
   <link rel="stylesheet" href="style.css">
   <style>
-    .focus-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
-      gap: 2.5rem;
-      margin-bottom: 6rem;
-    }
     .grantee-list { display: grid; grid-template-columns: 1fr; gap: 3rem; }
     .grantee-card {
       display: grid;
-      grid-template-columns: 300px 1fr;
-      background-color: #162231;
-      border: 1px solid rgba(213,168,83,0.1);
-      border-radius: 16px;
+      grid-template-columns: 320px 1fr;
+      background: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: 20px;
       overflow: hidden;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      box-shadow: 0 4px 20px var(--color-shadow);
       transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .grantee-card:hover {
       transform: translateY(-5px);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-      border-color: rgba(213,168,83,0.2);
+      box-shadow: 0 16px 48px var(--color-shadow-lg);
+      border-color: rgba(45, 49, 146, 0.12);
     }
     .grantee-details {
-      padding: 3rem;
+      padding: 2.75rem;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: center;
     }
-    .grantee-details h3 { color: #D4A853; }
-    .grantee-details p { font-size: 1.05rem; opacity: 0.8; line-height: 1.7; }
+    .grantee-details h3 { color: var(--color-navy); font-size: 1.5rem; }
+    .grantee-details p { font-size: 1rem; line-height: 1.7; }
+    .grantee-location {
+      font-size: 0.85rem;
+      color: var(--color-text-muted);
+      display: block;
+      margin-bottom: 1.25rem;
+      opacity: 0.7;
+    }
     @media (max-width: 900px) {
       .grantee-card { grid-template-columns: 1fr; }
-      .focus-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -59,48 +59,81 @@
     </div>
   </header>
 
+  <!-- Focus Areas as Numbered Content Blocks -->
   <section class="section" style="padding-top: 5rem;">
     <div class="section-container">
       <div class="section-header reveal">
         <span class="section-subtitle">What We Fund</span>
         <h1>Fields of Work</h1>
-        <p>At RAFT, we believe that meaningful change begins with the courage to imagine a different future. We support ideas that look at problems differently, trust communities as drivers of progress, and use knowledge to open new pathways for impact.</p>
+        <p>We believe that meaningful change begins with the courage to imagine a different future. We support ideas that look at problems differently, trust communities as drivers of progress, and use knowledge to open new pathways for impact.</p>
       </div>
 
-      <div class="reveal" style="margin-bottom: 5rem; border-radius: 16px; overflow: hidden; border: 1px solid rgba(213,168,83,0.1);">
+      <div class="reveal" style="margin-bottom: 5rem; border-radius: 20px; overflow: hidden; box-shadow: 0 16px 48px var(--color-shadow-lg);">
         <img src="images/vision_mission_banner.jpg" alt="RAFT Strategic Focus Pillars" style="width: 100%; display: block; height: auto;">
       </div>
 
-      <div class="focus-grid reveal">
-        <div class="card">
-          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg></div>
-          <h3>1. Educating Girls</h3>
+      <!-- Alternating focus area blocks -->
+      <div class="content-block reveal">
+        <div class="block-text">
+          <div class="block-number">01</div>
+          <h2>Educating Girls</h2>
           <p>When a girl learns, her world expands—and so does the world around her. We invest in initiatives that unlock opportunity, agency, and aspiration for girls, enabling them to lead with confidence and shape their own futures.</p>
         </div>
-        <div class="card">
-          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93z"/></svg></div>
-          <h3>2. Biodiversity &amp; Sustainable Development</h3>
-          <p>India's ecosystems hold immense beauty and wisdom. We support efforts that protect these fragile landscapes, uplift the communities that depend on them, and build a sustainable, resilient future grounded in harmony with nature.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg></div>
-          <h3>3. Tribal Education (North East)</h3>
-          <p>The North East's tribal communities carry deep cultural heritage. We partner with organisations that strengthen education through community-rooted, culturally respectful approaches, ensuring children learn with dignity and belonging.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></svg></div>
-          <h3>4. Science &amp; Tech Inventive Ventures</h3>
-          <p>India has the talent to imagine world-changing solutions. We support science-driven incubators and inventive startups that address complex, structural human problems and expand the boundaries of what is possible.</p>
-        </div>
-        <div class="card">
-          <div class="card-icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93z"/></svg></div>
-          <h3>5. Developmental Disability Inclusion</h3>
-          <p>Every individual deserves the opportunity to learn, grow, and participate fully. We support organisations that champion inclusion, dignity, and independence through skill training, food programs, and employment ecosystems.</p>
+        <div class="block-image">
+          <img src="images/home_banner_girls.jpg" alt="Girls education programs">
         </div>
       </div>
 
-      <!-- Grantees -->
-      <div class="section-header reveal" style="margin-top: 4rem;">
+      <div class="content-block reverse reveal">
+        <div class="block-image">
+          <img src="images/home_banner_hornbill.jpg" alt="Biodiversity conservation">
+        </div>
+        <div class="block-text">
+          <div class="block-number">02</div>
+          <h2>Biodiversity &amp; Sustainable Development</h2>
+          <p>India's ecosystems hold immense beauty and wisdom. We support efforts that protect these fragile landscapes, uplift the communities that depend on them, and build a sustainable, resilient future grounded in harmony with nature.</p>
+        </div>
+      </div>
+
+      <div class="content-block reveal">
+        <div class="block-text">
+          <div class="block-number">03</div>
+          <h2>Tribal Education (North East)</h2>
+          <p>The North East's tribal communities carry deep cultural heritage. We partner with organisations that strengthen education through community-rooted, culturally respectful approaches, ensuring children learn with dignity and belonging.</p>
+        </div>
+        <div class="block-image">
+          <img src="images/home_banner_children.jpg" alt="Tribal education in Northeast India">
+        </div>
+      </div>
+
+      <div class="content-block reverse reveal">
+        <div class="block-image">
+          <img src="images/home_banner_venture.jpg" alt="Science and technology ventures">
+        </div>
+        <div class="block-text">
+          <div class="block-number">04</div>
+          <h2>Science &amp; Tech Inventive Ventures</h2>
+          <p>India has the talent to imagine world-changing solutions. We support science-driven incubators and inventive startups that address complex, structural human problems and expand the boundaries of what is possible.</p>
+        </div>
+      </div>
+
+      <div class="content-block reveal">
+        <div class="block-text">
+          <div class="block-number">05</div>
+          <h2>Developmental Disability Inclusion</h2>
+          <p>Every individual deserves the opportunity to learn, grow, and participate fully. We support organisations that champion inclusion, dignity, and independence through skill training, food programs, and employment ecosystems.</p>
+        </div>
+        <div class="block-image">
+          <img src="images/home_banner_culinary.jpg" alt="Disability inclusion culinary training">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grantees -->
+  <section class="section" style="background-color: var(--color-bg-alt);">
+    <div class="section-container">
+      <div class="section-header reveal">
         <span class="section-subtitle">Partners in Hope</span>
         <h2>Our Grantees</h2>
         <p>Through trust-based grantmaking, flexible funding, and sustained collaboration, we back organisations that turn vision into lasting impact.</p>
@@ -113,7 +146,7 @@
             <div>
               <div class="tag" style="margin-bottom: 1rem;">Girls Education</div>
               <h3>Aatmaja Foundation</h3>
-              <span style="font-size: 0.85rem; opacity: 0.6; display: block; margin-bottom: 1.25rem;">Based in Pune, MH</span>
+              <span class="grantee-location">Based in Pune, MH</span>
               <p>Aatmaja Foundation empowers underprivileged girls through education, mentoring, and career guidance. Founded in 2015 with just 20 girls, it now supports over 400 beneficiaries and has positively impacted more than 500 girls across Maharashtra.</p>
             </div>
           </div>
@@ -125,7 +158,7 @@
             <div>
               <div class="tag" style="margin-bottom: 1rem;">Ecology &amp; Biodiversity</div>
               <h3>Sahyadri Sankalp Society</h3>
-              <span style="font-size: 0.85rem; opacity: 0.6; display: block; margin-bottom: 1.25rem;">Western Ghats Region</span>
+              <span class="grantee-location">Western Ghats Region</span>
               <p>Sahyadri Sankalp Society works to protect the fragile ecosystems of the Western Ghats (a UNESCO World Heritage Site). Restoring habitats, promoting eco-friendly agricultural practices, and building sustainable livelihoods.</p>
             </div>
           </div>
@@ -137,7 +170,7 @@
             <div>
               <div class="tag" style="margin-bottom: 1rem;">Tribal Education</div>
               <h3>The Hummingbird School</h3>
-              <span style="font-size: 0.85rem; opacity: 0.6; display: block; margin-bottom: 1.25rem;">Northeast India</span>
+              <span class="grantee-location">Northeast India</span>
               <p>The Hummingbird School operationalizes holistic education for underserved rural, tribal, and remote children. Nurturing social, physical, and emotional growth, the school also serves as a teacher training hub, hosting 500+ educators nationwide.</p>
             </div>
           </div>
@@ -149,7 +182,7 @@
             <div>
               <div class="tag" style="margin-bottom: 1rem;">Science &amp; Technology</div>
               <h3>Venture Center</h3>
-              <span style="font-size: 0.85rem; opacity: 0.6; display: block; margin-bottom: 1.25rem;">Pune, MH</span>
+              <span class="grantee-location">Pune, MH</span>
               <p>Venture Center was set up by the National Chemical Laboratory under CSIR as a non-profit incubator. It is an approved incubator of DST-NSTEDB and BIRAC, supporting inventive science- and technology-led ventures solving hard global problems.</p>
             </div>
           </div>
@@ -161,7 +194,7 @@
             <div>
               <div class="tag" style="margin-bottom: 1rem;">Disability Inclusion</div>
               <h3>The Veruschka Foundation</h3>
-              <span style="font-size: 0.85rem; opacity: 0.6; display: block; margin-bottom: 1.25rem;">Section 8 Not-For-Profit</span>
+              <span class="grantee-location">Section 8 Not-For-Profit</span>
               <p>Established in memory of Veruschka Dias, this foundation empowers people with developmental disabilities and autism through food-based culinary training. Using cookery as its core medium, it builds independence and supports sustainable entrepreneurship.</p>
             </div>
           </div>
